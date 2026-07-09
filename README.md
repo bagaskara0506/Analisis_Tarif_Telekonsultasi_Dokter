@@ -46,6 +46,8 @@ Sistem Triage (Penyaringan) di Aplikasi: Jangan langsung memaparkan pengguna yan
 
 # Tautan Resource :
 
+Github : https://github.com/bagaskara0506/Analisis_Tarif_Telekonsultasi_Dokter.git
+
 Tableau : https://public.tableau.com/views/Analisis_Tarif_Telekonsultasi_Dokter/DS-ANALISATARIFTELEKONSULTASI?:language=en-US&publish=yes&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
 Linkedin : https://www.linkedin.com/in/satria-bagaskara/
