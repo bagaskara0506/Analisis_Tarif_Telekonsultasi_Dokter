@@ -1,0 +1,1160 @@
+<?xml version='1.0' encoding='utf-8' ?>
+
+<!-- build 20261.26.0226.1626                               -->
+<workbook original-version='18.1' source-build='2026.1.0 (20261.26.0226.1626)' source-platform='win' version='18.1' xml:base='https://public.tableau.com' xmlns:user='http://www.tableausoftware.com/xml/user'>
+  <document-format-change-manifest>
+    <AccessibleZoneTabOrder />
+    <AnimationOnByDefault />
+    <AutoCreateAndUpdateDSDPhoneLayouts />
+    <_.fcp.IndividualControlFormatting.true...IndividualControlFormatting />
+    <IntuitiveSorting />
+    <IntuitiveSorting_SP2 />
+    <MapboxVectorStylesAndLayers />
+    <MarkAnimation />
+    <ObjectModelEncapsulateLegacy />
+    <ObjectModelExtractV2 />
+    <ObjectModelTableType />
+    <ParameterAction />
+    <ParameterActionClearSelection />
+    <SchemaViewerObjectModel />
+    <SetMembershipControl />
+    <SheetIdentifierTracking />
+    <SortTagCleanup />
+    <_.fcp.VConnDownstreamExtractsWithWarnings.true...VConnDownstreamExtractsWithWarnings />
+    <WindowsPersistSimpleIdentifiers />
+    <WorksheetBackgroundTransparency />
+  </document-format-change-manifest>
+  <repository-location derived-from='https://public.tableau.com/workbooks/Analisis_Tarif_Telekonsultasi_Dokter?rev=1.3' id='Analisis_Tarif_Telekonsultasi_Dokter' path='/workbooks' revision='1.5' />
+  <preferences>
+    <preference name='ui.encoding.shelf.height' value='24' />
+    <preference name='ui.shelf.height' value='26' />
+  </preferences>
+  <datasources>
+    <datasource caption='clean_halodoc_data' inline='true' name='federated.05dksge1ngbv9u190lyfd1apb9nd' version='18.1'>
+      <connection class='federated'>
+        <named-connections>
+          <named-connection caption='clean_halodoc_data' name='textscan.0r18djc056eg171cigbmx0etrbt5'>
+            <connection class='textscan' directory='C:/Users/satria.bagaskara/Documents/Data Analyst/Analisis_Tarif_Telekonsultasi_Dokter/data/processed' workgroup-auth-mode='as-is' />
+          </named-connection>
+        </named-connections>
+        <relation connection='textscan.0r18djc056eg171cigbmx0etrbt5' name='clean_halodoc_data.csv' table='[clean_halodoc_data#csv]' type='table'>
+          <columns character-set='UTF-8' header='yes' locale='id_ID'>
+            <column datatype='string' name='Kategori' ordinal='0' />
+            <column datatype='string' name='Nama_Dokter' ordinal='1' />
+            <column datatype='string' name='Spesialisasi' ordinal='2' />
+            <column datatype='integer' name='Pengalaman_Tahun' ordinal='3' />
+            <column datatype='integer' name='Rating_Suka_Persen' ordinal='4' />
+            <column datatype='integer' name='Harga_Terkini_Rp' ordinal='5' />
+            <column datatype='integer' name='Harga_Lama_Rp' ordinal='6' />
+            <column datatype='string' name='Status' ordinal='7' />
+          </columns>
+        </relation>
+        <metadata-records>
+          <metadata-record class='capability'>
+            <remote-name />
+            <remote-type>0</remote-type>
+            <parent-name>[clean_halodoc_data.csv]</parent-name>
+            <remote-alias />
+            <aggregation>Count</aggregation>
+            <contains-null>true</contains-null>
+            <attributes>
+              <attribute datatype='string' name='character-set'>&quot;UTF-8&quot;</attribute>
+              <attribute datatype='string' name='collation'>&quot;binary&quot;</attribute>
+              <attribute datatype='string' name='currency'>&quot;Rp&quot;</attribute>
+              <attribute datatype='string' name='decimal-char'>&quot;,&quot;</attribute>
+              <attribute datatype='string' name='header-row'>&quot;true&quot;</attribute>
+              <attribute datatype='string' name='locale'>&quot;id_ID&quot;</attribute>
+              <attribute datatype='string' name='single-char'>&quot;&quot;</attribute>
+              <attribute datatype='string' name='thousands-char'>&quot;.&quot;</attribute>
+            </attributes>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Kategori</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Kategori]</local-name>
+            <parent-name>[clean_halodoc_data.csv]</parent-name>
+            <remote-alias>Kategori</remote-alias>
+            <ordinal>0</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[clean_halodoc_data.csv_58C152AD57AF48E4A5594DFAB74297DE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Nama_Dokter</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Nama_Dokter]</local-name>
+            <parent-name>[clean_halodoc_data.csv]</parent-name>
+            <remote-alias>Nama_Dokter</remote-alias>
+            <ordinal>1</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[clean_halodoc_data.csv_58C152AD57AF48E4A5594DFAB74297DE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Spesialisasi</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Spesialisasi]</local-name>
+            <parent-name>[clean_halodoc_data.csv]</parent-name>
+            <remote-alias>Spesialisasi</remote-alias>
+            <ordinal>2</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[clean_halodoc_data.csv_58C152AD57AF48E4A5594DFAB74297DE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Pengalaman_Tahun</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Pengalaman_Tahun]</local-name>
+            <parent-name>[clean_halodoc_data.csv]</parent-name>
+            <remote-alias>Pengalaman_Tahun</remote-alias>
+            <ordinal>3</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[clean_halodoc_data.csv_58C152AD57AF48E4A5594DFAB74297DE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Rating_Suka_Persen</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Rating_Suka_Persen]</local-name>
+            <parent-name>[clean_halodoc_data.csv]</parent-name>
+            <remote-alias>Rating_Suka_Persen</remote-alias>
+            <ordinal>4</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[clean_halodoc_data.csv_58C152AD57AF48E4A5594DFAB74297DE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Harga_Terkini_Rp</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Harga_Terkini_Rp]</local-name>
+            <parent-name>[clean_halodoc_data.csv]</parent-name>
+            <remote-alias>Harga_Terkini_Rp</remote-alias>
+            <ordinal>5</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[clean_halodoc_data.csv_58C152AD57AF48E4A5594DFAB74297DE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Harga_Lama_Rp</remote-name>
+            <remote-type>20</remote-type>
+            <local-name>[Harga_Lama_Rp]</local-name>
+            <parent-name>[clean_halodoc_data.csv]</parent-name>
+            <remote-alias>Harga_Lama_Rp</remote-alias>
+            <ordinal>6</ordinal>
+            <local-type>integer</local-type>
+            <aggregation>Sum</aggregation>
+            <contains-null>true</contains-null>
+            <object-id>[clean_halodoc_data.csv_58C152AD57AF48E4A5594DFAB74297DE]</object-id>
+          </metadata-record>
+          <metadata-record class='column'>
+            <remote-name>Status</remote-name>
+            <remote-type>129</remote-type>
+            <local-name>[Status]</local-name>
+            <parent-name>[clean_halodoc_data.csv]</parent-name>
+            <remote-alias>Status</remote-alias>
+            <ordinal>7</ordinal>
+            <local-type>string</local-type>
+            <aggregation>Count</aggregation>
+            <scale>1</scale>
+            <width>1073741823</width>
+            <contains-null>true</contains-null>
+            <collation flag='0' name='binary' />
+            <object-id>[clean_halodoc_data.csv_58C152AD57AF48E4A5594DFAB74297DE]</object-id>
+          </metadata-record>
+        </metadata-records>
+      </connection>
+      <aliases enabled='yes' />
+      <column caption='Kategori Harga' datatype='string' name='[Calculation_0249335220297728]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [Harga_Terkini_Rp] &lt; 50000 THEN &quot;Tarif di bawah 50k&quot; ELSE &quot;Tarif di Atas 50k&quot; END' />
+      </column>
+      <column caption='Grup Senioritas' datatype='string' name='[Calculation_0249335221444609]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF [Pengalaman_Tahun] &lt;= 5 THEN &quot;0-5 thn (Muda)&quot; ELSEIF [Pengalaman_Tahun] &lt;= 10 THEN &quot;6-10 thn (Menengah)&quot; ELSEIF [Pengalaman_Tahun] &lt;= 20 THEN &quot;11-20 thn (Senior)&quot; ELSE &quot;&gt; 20 thn (Sangat Senior)&quot; END' />
+      </column>
+      <column caption='Tipe Layanan (Mental vs Fisik)' datatype='string' name='[Calculation_0249335221538818]' role='dimension' type='nominal'>
+        <calculation class='tableau' formula='IF CONTAINS([Kategori], &quot;Psikolog&quot;) OR CONTAINS([Kategori], &quot;Psikiater&quot;) OR CONTAINS([Kategori], &quot;Mental&quot;) OR CONTAINS([Kategori], &quot;Seksual&quot;) OR CONTAINS([Kategori], &quot;Kecemasan&quot;) OR CONTAINS([Kategori], &quot;Stres&quot;) OR CONTAINS([Kategori], &quot;Depresi&quot;) THEN &quot;Mental Health&quot; ELSE &quot;Physical Health&quot; END' />
+      </column>
+      <column caption='KATEGORI' datatype='string' name='[Kategori]' role='dimension' type='nominal' />
+      <column caption='SPESIALISASI' datatype='string' name='[Spesialisasi]' role='dimension' type='nominal' />
+      <column caption='clean_halodoc_data.csv' datatype='table' name='[__tableau_internal_object_id__].[clean_halodoc_data.csv_58C152AD57AF48E4A5594DFAB74297DE]' role='measure' type='quantitative' />
+      <column-instance column='[Calculation_0249335220297728]' derivation='None' name='[none:Calculation_0249335220297728:nk]' pivot='key' type='nominal' />
+      <column-instance column='[Calculation_0249335221538818]' derivation='None' name='[none:Calculation_0249335221538818:nk]' pivot='key' type='nominal' />
+      <extract _.fcp.VConnDownstreamExtractsWithWarnings.true...user-specific='false' count='-1' enabled='true' object-id='' units='records'>
+        <connection access_mode='readonly' author-locale='en_US' class='hyper' dbname='Data/TableauTemp/#TableauTemp_1z0tah91tvo25h1996k0b191fw36.hyper' default-settings='hyper' schema='Extract' sslmode='' tablename='Extract' update-time='07/08/2026 11:59:42 PM' username=''>
+          <relation name='Extract' table='[Extract].[Extract]' type='table' />
+          <metadata-records>
+            <metadata-record class='column'>
+              <remote-name>Kategori</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Kategori]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Kategori</remote-alias>
+              <ordinal>0</ordinal>
+              <family>clean_halodoc_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>43</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[clean_halodoc_data.csv_58C152AD57AF48E4A5594DFAB74297DE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Nama_Dokter</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Nama_Dokter]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Nama_Dokter</remote-alias>
+              <ordinal>1</ordinal>
+              <family>clean_halodoc_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>1088</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[clean_halodoc_data.csv_58C152AD57AF48E4A5594DFAB74297DE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Spesialisasi</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Spesialisasi]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Spesialisasi</remote-alias>
+              <ordinal>2</ordinal>
+              <family>clean_halodoc_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>51</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[clean_halodoc_data.csv_58C152AD57AF48E4A5594DFAB74297DE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Pengalaman_Tahun</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Pengalaman_Tahun]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Pengalaman_Tahun</remote-alias>
+              <ordinal>3</ordinal>
+              <family>clean_halodoc_data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>39</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[clean_halodoc_data.csv_58C152AD57AF48E4A5594DFAB74297DE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Rating_Suka_Persen</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Rating_Suka_Persen]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Rating_Suka_Persen</remote-alias>
+              <ordinal>4</ordinal>
+              <family>clean_halodoc_data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>20</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[clean_halodoc_data.csv_58C152AD57AF48E4A5594DFAB74297DE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Harga_Terkini_Rp</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Harga_Terkini_Rp]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Harga_Terkini_Rp</remote-alias>
+              <ordinal>5</ordinal>
+              <family>clean_halodoc_data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>39</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[clean_halodoc_data.csv_58C152AD57AF48E4A5594DFAB74297DE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Harga_Lama_Rp</remote-name>
+              <remote-type>20</remote-type>
+              <local-name>[Harga_Lama_Rp]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Harga_Lama_Rp</remote-alias>
+              <ordinal>6</ordinal>
+              <family>clean_halodoc_data.csv</family>
+              <local-type>integer</local-type>
+              <aggregation>Sum</aggregation>
+              <approx-count>39</approx-count>
+              <contains-null>true</contains-null>
+              <object-id>[clean_halodoc_data.csv_58C152AD57AF48E4A5594DFAB74297DE]</object-id>
+            </metadata-record>
+            <metadata-record class='column'>
+              <remote-name>Status</remote-name>
+              <remote-type>129</remote-type>
+              <local-name>[Status]</local-name>
+              <parent-name>[Extract]</parent-name>
+              <remote-alias>Status</remote-alias>
+              <ordinal>7</ordinal>
+              <family>clean_halodoc_data.csv</family>
+              <local-type>string</local-type>
+              <aggregation>Count</aggregation>
+              <approx-count>3</approx-count>
+              <contains-null>true</contains-null>
+              <collation flag='0' name='binary' />
+              <object-id>[clean_halodoc_data.csv_58C152AD57AF48E4A5594DFAB74297DE]</object-id>
+            </metadata-record>
+          </metadata-records>
+        </connection>
+      </extract>
+      <layout dim-ordering='alphabetic' measure-ordering='alphabetic' show-structure='true' />
+      <style>
+        <style-rule element='mark'>
+          <encoding attr='color' field='[none:Calculation_0249335220297728:nk]' type='palette'>
+            <map to='#4e79a7'>
+              <bucket>&quot;Premium (&gt;= 50k)&quot;</bucket>
+            </map>
+            <map to='#8ed07f'>
+              <bucket>&quot;Tarif di bawah 50k&quot;</bucket>
+            </map>
+            <map to='#a73720'>
+              <bucket>&quot;Tarif di Atas 50k&quot;</bucket>
+            </map>
+            <map to='#f28e2b'>
+              <bucket>&quot;Ramah Kantong (&lt; 50k)&quot;</bucket>
+            </map>
+          </encoding>
+          <encoding attr='color' field='[none:Calculation_0249335221538818:nk]' type='palette'>
+            <map to='#76b7b2'>
+              <bucket>&quot;Physical Health&quot;</bucket>
+            </map>
+            <map to='#edc948'>
+              <bucket>&quot;Mental Health&quot;</bucket>
+            </map>
+          </encoding>
+        </style-rule>
+      </style>
+      <semantic-values>
+        <semantic-value key='[Country].[Name]' value='&quot;Indonesia&quot;' />
+      </semantic-values>
+      <object-graph>
+        <objects>
+          <object caption='clean_halodoc_data.csv' id='clean_halodoc_data.csv_58C152AD57AF48E4A5594DFAB74297DE'>
+            <properties context=''>
+              <relation connection='textscan.0r18djc056eg171cigbmx0etrbt5' name='clean_halodoc_data.csv' table='[clean_halodoc_data#csv]' type='table'>
+                <columns character-set='UTF-8' header='yes' locale='id_ID'>
+                  <column datatype='string' name='Kategori' ordinal='0' />
+                  <column datatype='string' name='Nama_Dokter' ordinal='1' />
+                  <column datatype='string' name='Spesialisasi' ordinal='2' />
+                  <column datatype='integer' name='Pengalaman_Tahun' ordinal='3' />
+                  <column datatype='integer' name='Rating_Suka_Persen' ordinal='4' />
+                  <column datatype='integer' name='Harga_Terkini_Rp' ordinal='5' />
+                  <column datatype='integer' name='Harga_Lama_Rp' ordinal='6' />
+                  <column datatype='string' name='Status' ordinal='7' />
+                </columns>
+              </relation>
+            </properties>
+            <properties context='extract'>
+              <relation name='Extract' table='[Extract].[Extract]' type='table' />
+            </properties>
+          </object>
+        </objects>
+      </object-graph>
+    </datasource>
+  </datasources>
+  <mapsources>
+    <mapsource name='Tableau' />
+  </mapsources>
+  <actions>
+    <edit-parameter-action caption='ParameterColorStart1' name='[Action1_14A6CF2AC44848718725A20E7534EF9F]'>
+      <activation type='on-select' />
+      <source type='sheet' worksheet='2. Supply vs Harga Layanan' />
+      <agg-type type='min' />
+      <clear-option type='do-nothing' value='i:1' />
+      <params>
+        <param name='source-field' value='[federated.05dksge1ngbv9u190lyfd1apb9nd].[sum:Harga_Terkini_Rp:qk]' />
+        <param name='target-parameter' value='[Parameters].[ColorStart]' />
+      </params>
+    </edit-parameter-action>
+  </actions>
+  <worksheets>
+    <worksheet name='1. Segmen Tarif'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontsize='16'>PEMETAAN SEGMEN HARGA</run>
+            <run fontalignment='1'>Æ&#10;&#10;&#10;</run>
+          </formatted-text>
+        </title>
+        <caption>
+          <formatted-text>
+            <run fontcolor='#bbbebf' fontname='Consolas,Courier New,monospace' fontsize='8'><![CDATA[Pemetaan Harga: Dari total dokter yang tersedia, seberapa banyak yang tarifnya ramah di kantong pasien (< Rp 50.000) dibandingkan yang bertarif premium atau > Rp. 50.000?]]></run>
+          </formatted-text>
+        </caption>
+      </layout-options>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Analisis_Tarif_Telekonsultasi_Dokter/1_SegmenTarif?rev=' id='131727378' path='/workbooks/Analisis_Tarif_Telekonsultasi_Dokter' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='clean_halodoc_data' name='federated.05dksge1ngbv9u190lyfd1apb9nd' />
+          </datasources>
+          <mapsources>
+            <mapsource name='Tableau' />
+          </mapsources>
+          <datasource-dependencies datasource='federated.05dksge1ngbv9u190lyfd1apb9nd'>
+            <column caption='Kategori Harga' datatype='string' name='[Calculation_0249335220297728]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [Harga_Terkini_Rp] &lt; 50000 THEN &quot;Tarif di bawah 50k&quot; ELSE &quot;Tarif di Atas 50k&quot; END' />
+            </column>
+            <column datatype='integer' name='[Harga_Terkini_Rp]' role='measure' type='quantitative' />
+            <column datatype='string' name='[Nama_Dokter]' role='dimension' type='nominal' />
+            <column-instance column='[Calculation_0249335220297728]' derivation='None' name='[none:Calculation_0249335220297728:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Nama_Dokter]' derivation='Count' name='[pcto:cnt:Nama_Dokter:qk:3]' pivot='key' type='quantitative'>
+              <table-calc ordering-type='Table' type='PctTotal' />
+            </column-instance>
+          </datasource-dependencies>
+          <manual-sort column='[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Calculation_0249335220297728:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Premium (&gt;= 50k)&quot;</bucket>
+              <bucket>&quot;Ramah Kantong (&lt; 50k)&quot;</bucket>
+              <bucket>%all%</bucket>
+            </dictionary>
+          </manual-sort>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='map-layer'>
+            <format attr='enabled' id='b01002_001e' value='false' />
+            <format attr='enabled' id='b01002_002e' value='false' />
+            <format attr='enabled' id='b01002_003e' value='false' />
+            <format attr='enabled' id='dp02_0001e' value='false' />
+            <format attr='enabled' id='dp02_0015e' value='false' />
+            <format attr='enabled' id='dp03_0027e_plus_dp03_0029e' value='false' />
+            <format attr='enabled' id='dp03_0028e' value='false' />
+            <format attr='enabled' id='dp03_0030e_plus_dp03_0031e' value='false' />
+            <format attr='enabled' id='dp03_0062e' value='false' />
+            <format attr='enabled' id='dp03_0088e' value='false' />
+            <format attr='enabled' id='dp04_0001e' value='false' />
+            <format attr='enabled' id='dp04_0046e' value='false' />
+            <format attr='enabled' id='dp04_0047e' value='false' />
+            <format attr='enabled' id='dp04_0089e' value='false' />
+            <format attr='enabled' id='dp05_0001e' value='false' />
+            <format attr='enabled' id='dp05_0002e_div_dp05_0003e' value='false' />
+            <format attr='enabled' id='dp05_0032e' value='false' />
+            <format attr='enabled' id='dp05_0033e' value='false' />
+            <format attr='enabled' id='dp05_0034e' value='false' />
+            <format attr='enabled' id='dp05_0039e' value='false' />
+            <format attr='enabled' id='dp05_0047e' value='false' />
+            <format attr='enabled' id='dp05_0053e' value='false' />
+            <format attr='enabled' id='dp05_0066e' value='false' />
+            <format attr='enabled' id='dp05_0077e' value='false' />
+          </style-rule>
+          <style-rule element='map'>
+            <format attr='washout' value='0' />
+            <format attr='map-style' value='light' />
+          </style-rule>
+          <style-rule element='map-data-layer'>
+            <format attr='palette' value='tableau-map-blue-green-light' />
+            <format attr='geo-area-type' value='State' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Pie' />
+            <mark-sizing mark-sizing-setting='marks-scaling-off' />
+            <encodings>
+              <color column='[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Calculation_0249335220297728:nk]' />
+              <wedge-size column='[federated.05dksge1ngbv9u190lyfd1apb9nd].[pcto:cnt:Nama_Dokter:qk:3]' />
+              <text column='[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Calculation_0249335220297728:nk]' />
+              <text column='[federated.05dksge1ngbv9u190lyfd1apb9nd].[pcto:cnt:Nama_Dokter:qk:3]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#757575'>Kategori Harga&#9;: </run>
+                <run bold='true'><![CDATA[<[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Calculation_0249335220297728:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>Total Dokter Berdasarkan Kategori Dengan Tarif Tersebut	: </run>
+                <run bold='true'><![CDATA[<[federated.05dksge1ngbv9u190lyfd1apb9nd].[pcto:cnt:Nama_Dokter:qk:3]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <customized-label>
+              <formatted-text>
+                <run>&lt;</run>
+                <run>[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Calculation_0249335220297728:nk]</run>
+                <run>&gt;&#10;&lt;</run>
+                <run>[federated.05dksge1ngbv9u190lyfd1apb9nd].[pcto:cnt:Nama_Dokter:qk:3]</run>
+                <run>&gt;</run>
+              </formatted-text>
+            </customized-label>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-align' value='center' />
+                <format attr='text-orientation' value='0' />
+                <format attr='wrap' value='on' />
+                <format attr='vertical-align' value='center' />
+              </style-rule>
+              <style-rule element='datalabel'>
+                <format attr='color-mode' value='user' />
+                <format attr='font-weight' value='bold' />
+                <format attr='color' value='#757575' />
+                <format attr='font-size' value='12' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='size' value='1.7471270561218262' />
+                <format attr='mark-transparency' value='255' />
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-mode' value='all' />
+                <format attr='mark-labels-cull' value='false' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows />
+        <cols />
+        <percentages enabled='true' mode='table' />
+      </table>
+      <simple-id uuid='{14D9A20F-2A7D-4DAD-A7ED-72E73A34162C}' />
+    </worksheet>
+    <worksheet name='2. Supply vs Harga Layanan'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontsize='16'>TOTAL DOKTER PERKATEGORI DAN TIPE VS HARGA TERKINI</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Analisis_Tarif_Telekonsultasi_Dokter/2_SupplyvsHargaLayanan?rev=' id='131727379' path='/workbooks/Analisis_Tarif_Telekonsultasi_Dokter' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='clean_halodoc_data' name='federated.05dksge1ngbv9u190lyfd1apb9nd' />
+          </datasources>
+          <datasource-dependencies datasource='federated.05dksge1ngbv9u190lyfd1apb9nd'>
+            <column caption='Tipe Layanan (Mental vs Fisik)' datatype='string' name='[Calculation_0249335221538818]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF CONTAINS([Kategori], &quot;Psikolog&quot;) OR CONTAINS([Kategori], &quot;Psikiater&quot;) OR CONTAINS([Kategori], &quot;Mental&quot;) OR CONTAINS([Kategori], &quot;Seksual&quot;) OR CONTAINS([Kategori], &quot;Kecemasan&quot;) OR CONTAINS([Kategori], &quot;Stres&quot;) OR CONTAINS([Kategori], &quot;Depresi&quot;) THEN &quot;Mental Health&quot; ELSE &quot;Physical Health&quot; END' />
+            </column>
+            <column datatype='integer' name='[Harga_Terkini_Rp]' role='measure' type='quantitative' />
+            <column caption='KATEGORI' datatype='string' name='[Kategori]' role='dimension' type='nominal' />
+            <column datatype='string' name='[Nama_Dokter]' role='dimension' type='nominal' />
+            <column-instance column='[Harga_Terkini_Rp]' derivation='Avg' name='[avg:Harga_Terkini_Rp:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Nama_Dokter]' derivation='Count' name='[cnt:Nama_Dokter:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0249335221538818]' derivation='None' name='[none:Calculation_0249335221538818:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Kategori]' derivation='None' name='[none:Kategori:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Harga_Terkini_Rp]' derivation='Sum' name='[sum:Harga_Terkini_Rp:qk]' pivot='key' type='quantitative' />
+          </datasource-dependencies>
+          <manual-sort column='[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Calculation_0249335221538818:nk]' direction='ASC'>
+            <dictionary>
+              <bucket>&quot;Mental Health&quot;</bucket>
+              <bucket>&quot;Physical Health&quot;</bucket>
+            </dictionary>
+          </manual-sort>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Kategori:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.05dksge1ngbv9u190lyfd1apb9nd].[cnt:Nama_Dokter:qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.05dksge1ngbv9u190lyfd1apb9nd].[cnt:Nama_Dokter:qk]' scope='cols' value='TOTAL DOKTER' />
+            <format attr='title' class='0' field='[federated.05dksge1ngbv9u190lyfd1apb9nd].[avg:Harga_Terkini_Rp:qk]' scope='cols' value='RATA - RATA HARGA TERKINI' />
+          </style-rule>
+          <style-rule element='cell'>
+            <format attr='height' field='[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Kategori:nk]' value='43' />
+          </style-rule>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Kategori:nk]' value='164' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='wrap' scope='rows' value='on' />
+            <format attr='text-orientation' scope='rows' value='0' />
+            <format attr='text-align' scope='rows' value='left' />
+            <format attr='vertical-align' scope='rows' value='center' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.05dksge1ngbv9u190lyfd1apb9nd].[sum:Harga_Terkini_Rp:qk]' num-steps='100' palette='blue_10_0' type='interpolated' />
+          </style-rule>
+          <style-rule element='table'>
+            <format attr='background-color' value='#00000000' />
+          </style-rule>
+          <style-rule element='legend'>
+            <format attr='col-width' field='[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Calculation_0249335221538818:nk]' value='140' />
+          </style-rule>
+          <_.fcp.IndividualControlFormatting.true...style-rule element='legend-title'>
+            <_.fcp.IndividualControlFormatting.true...format attr='text-align' field='[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Calculation_0249335221538818:nk]' id='legend-color' value='left' />
+          </_.fcp.IndividualControlFormatting.true...style-rule>
+          <style-rule element='legend-title-text'>
+            <format attr='color' field='[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Calculation_0249335221538818:nk]' value='Tipe Layanan'>
+              <formatted-text>
+                <run>Tipe Layanan</run>
+              </formatted-text>
+            </format>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#757575'>TIPE LAYANAN&#9;: </run>
+                <run bold='true'><![CDATA[<[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Calculation_0249335221538818:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>KATEGORI&#9;: </run>
+                <run bold='true'><![CDATA[<[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Kategori:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>TOTAL DOKTER&#9;: </run>
+                <run bold='true'><![CDATA[<[federated.05dksge1ngbv9u190lyfd1apb9nd].[cnt:Nama_Dokter:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>RATA - RATA HARGA TERKINI&#9;: </run>
+                <run bold='true'><![CDATA[<[federated.05dksge1ngbv9u190lyfd1apb9nd].[avg:Harga_Terkini_Rp:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>TOTAL HARGA TERKINI&#9;: </run>
+                <run bold='true'><![CDATA[<[federated.05dksge1ngbv9u190lyfd1apb9nd].[sum:Harga_Terkini_Rp:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+              <style-rule element='pane'>
+                <format attr='minheight' value='-1' />
+                <format attr='maxheight' value='-1' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='1' selection-relaxation-option='selection-relaxation-allow' x-axis-name='[federated.05dksge1ngbv9u190lyfd1apb9nd].[cnt:Nama_Dokter:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Calculation_0249335221538818:nk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#757575'>TIPE LAYANAN&#9;: </run>
+                <run bold='true'><![CDATA[<[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Calculation_0249335221538818:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>KATEGORI&#9;: </run>
+                <run bold='true'><![CDATA[<[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Kategori:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>TOTAL DOKTER&#9;: </run>
+                <run bold='true'><![CDATA[<[federated.05dksge1ngbv9u190lyfd1apb9nd].[cnt:Nama_Dokter:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>RATA - RATA HARGA TERKINI&#9;: </run>
+                <run bold='true'><![CDATA[<[federated.05dksge1ngbv9u190lyfd1apb9nd].[avg:Harga_Terkini_Rp:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>TOTAL HARGA TERKINI&#9;: </run>
+                <run bold='true'><![CDATA[<[federated.05dksge1ngbv9u190lyfd1apb9nd].[sum:Harga_Terkini_Rp:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='datalabel'>
+                <format attr='color-mode' value='user' />
+                <format attr='color' value='#c0c0c0' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+          <pane id='2' selection-relaxation-option='selection-relaxation-allow' x-axis-name='[federated.05dksge1ngbv9u190lyfd1apb9nd].[avg:Harga_Terkini_Rp:qk]'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <encodings>
+              <color column='[federated.05dksge1ngbv9u190lyfd1apb9nd].[sum:Harga_Terkini_Rp:qk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#757575'>TIPE LAYANAN&#9;: </run>
+                <run bold='true'><![CDATA[<[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Calculation_0249335221538818:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>KATEGORI&#9;: </run>
+                <run bold='true'><![CDATA[<[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Kategori:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>TOTAL DOKTER&#9;: </run>
+                <run bold='true'><![CDATA[<[federated.05dksge1ngbv9u190lyfd1apb9nd].[cnt:Nama_Dokter:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>RATA - RATA HARGA TERKINI&#9;: </run>
+                <run bold='true'><![CDATA[<[federated.05dksge1ngbv9u190lyfd1apb9nd].[avg:Harga_Terkini_Rp:qk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>TOTAL HARGA TERKINI&#9;: </run>
+                <run bold='true'><![CDATA[<[federated.05dksge1ngbv9u190lyfd1apb9nd].[sum:Harga_Terkini_Rp:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='datalabel'>
+                <format attr='color-mode' value='user' />
+                <format attr='font-weight' value='normal' />
+                <format attr='color' value='#c0c0c0' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Kategori:nk]</rows>
+        <cols>([federated.05dksge1ngbv9u190lyfd1apb9nd].[cnt:Nama_Dokter:qk] + [federated.05dksge1ngbv9u190lyfd1apb9nd].[avg:Harga_Terkini_Rp:qk])</cols>
+      </table>
+      <simple-id uuid='{C9CCADC7-DF29-418D-81CE-661B4B62FE81}' />
+    </worksheet>
+    <worksheet name='3. Tren Tingkat Pengalaman'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontsize='16'>TREN TINGKAT PENGALAMAN BERBANDING DENGAN HARGA</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Analisis_Tarif_Telekonsultasi_Dokter/3_TrenTingkatPengalaman?rev=' id='131729425' path='/workbooks/Analisis_Tarif_Telekonsultasi_Dokter' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='clean_halodoc_data' name='federated.05dksge1ngbv9u190lyfd1apb9nd' />
+          </datasources>
+          <datasource-dependencies datasource='federated.05dksge1ngbv9u190lyfd1apb9nd'>
+            <column caption='Grup Senioritas' datatype='string' name='[Calculation_0249335221444609]' role='dimension' type='nominal'>
+              <calculation class='tableau' formula='IF [Pengalaman_Tahun] &lt;= 5 THEN &quot;0-5 thn (Muda)&quot; ELSEIF [Pengalaman_Tahun] &lt;= 10 THEN &quot;6-10 thn (Menengah)&quot; ELSEIF [Pengalaman_Tahun] &lt;= 20 THEN &quot;11-20 thn (Senior)&quot; ELSE &quot;&gt; 20 thn (Sangat Senior)&quot; END' />
+            </column>
+            <column datatype='integer' name='[Harga_Terkini_Rp]' role='measure' type='quantitative' />
+            <column datatype='integer' name='[Pengalaman_Tahun]' role='measure' type='quantitative' />
+            <column-instance column='[Harga_Terkini_Rp]' derivation='Avg' name='[avg:Harga_Terkini_Rp:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Calculation_0249335221444609]' derivation='None' name='[none:Calculation_0249335221444609:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='axis'>
+            <format attr='title' class='0' field='[federated.05dksge1ngbv9u190lyfd1apb9nd].[avg:Harga_Terkini_Rp:qk]' scope='rows' value='RATA - RATA HARGA TERKINI' />
+          </style-rule>
+          <style-rule element='label'>
+            <format attr='font-weight' field='[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Calculation_0249335221444609:nk]' value='bold' />
+          </style-rule>
+          <style-rule element='worksheet'>
+            <format attr='display-field-labels' scope='cols' value='false' />
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Automatic' />
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#757575'>TINGKAT PENGALAMAN&#9;: </run>
+                <run bold='true'><![CDATA[<[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Calculation_0249335221444609:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>HARGA RATA - RATA TERKINI&#9;: </run>
+                <run bold='true'><![CDATA[<[federated.05dksge1ngbv9u190lyfd1apb9nd].[avg:Harga_Terkini_Rp:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='mark'>
+                <format attr='mark-labels-show' value='true' />
+                <format attr='mark-labels-cull' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>[federated.05dksge1ngbv9u190lyfd1apb9nd].[avg:Harga_Terkini_Rp:qk]</rows>
+        <cols>[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Calculation_0249335221444609:nk]</cols>
+      </table>
+      <simple-id uuid='{BDE84F06-2BA9-4DC2-A461-B9F774CDBD05}' />
+    </worksheet>
+    <worksheet name='4. Pemetaan Tarif Spesifik'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1' fontsize='16'>PEMETAAN RATA - RATA TARIF BERDASARKAN KATEGORI DAN SPESIALISASI</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Analisis_Tarif_Telekonsultasi_Dokter/4_PemetaanTarifSpesifik?rev=' id='131729427' path='/workbooks/Analisis_Tarif_Telekonsultasi_Dokter' revision='' />
+      <table>
+        <view>
+          <datasources>
+            <datasource caption='clean_halodoc_data' name='federated.05dksge1ngbv9u190lyfd1apb9nd' />
+          </datasources>
+          <datasource-dependencies datasource='federated.05dksge1ngbv9u190lyfd1apb9nd'>
+            <column datatype='integer' name='[Harga_Terkini_Rp]' role='measure' type='quantitative' />
+            <column caption='KATEGORI' datatype='string' name='[Kategori]' role='dimension' type='nominal' />
+            <column caption='SPESIALISASI' datatype='string' name='[Spesialisasi]' role='dimension' type='nominal' />
+            <column-instance column='[Harga_Terkini_Rp]' derivation='Avg' name='[avg:Harga_Terkini_Rp:qk]' pivot='key' type='quantitative' />
+            <column-instance column='[Kategori]' derivation='None' name='[none:Kategori:nk]' pivot='key' type='nominal' />
+            <column-instance column='[Spesialisasi]' derivation='None' name='[none:Spesialisasi:nk]' pivot='key' type='nominal' />
+          </datasource-dependencies>
+          <shelf-sorts>
+            <shelf-sort-v2 dimension-to-sort='[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Spesialisasi:nk]' direction='DESC' is-on-innermost-dimension='true' measure-to-sort-by='[federated.05dksge1ngbv9u190lyfd1apb9nd].[avg:Harga_Terkini_Rp:qk]' shelf='rows' />
+          </shelf-sorts>
+          <aggregation value='true' />
+        </view>
+        <style>
+          <style-rule element='header'>
+            <format attr='width' field='[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Spesialisasi:nk]' value='496' />
+            <format attr='width' field='[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Kategori:nk]' value='208' />
+          </style-rule>
+          <style-rule element='field-labels-decoration'>
+            <format attr='text-align' value='center' />
+            <format attr='wrap' value='on' />
+            <format attr='text-orientation' value='0' />
+            <format attr='vertical-align' value='center' />
+          </style-rule>
+          <style-rule element='mark'>
+            <encoding attr='color' field='[federated.05dksge1ngbv9u190lyfd1apb9nd].[avg:Harga_Terkini_Rp:qk]' type='custom-interpolated'>
+              <color-palette custom='true' name='' type='ordered-sequential'>
+                <color>#f1f1f1</color>
+                <color>#eeeeee</color>
+                <color>#ebebeb</color>
+                <color>#e8e8e8</color>
+                <color>#e5e5e5</color>
+                <color>#e2e2e2</color>
+                <color>#dfdfdf</color>
+                <color>#dcdcdc</color>
+                <color>#d9d9d9</color>
+                <color>#d6d6d6</color>
+                <color>#d4d4d4</color>
+              </color-palette>
+            </encoding>
+          </style-rule>
+        </style>
+        <panes>
+          <pane selection-relaxation-option='selection-relaxation-allow'>
+            <view>
+              <breakdown value='auto' />
+            </view>
+            <mark class='Square' />
+            <encodings>
+              <color column='[federated.05dksge1ngbv9u190lyfd1apb9nd].[avg:Harga_Terkini_Rp:qk]' />
+              <text column='[federated.05dksge1ngbv9u190lyfd1apb9nd].[avg:Harga_Terkini_Rp:qk]' />
+            </encodings>
+            <customized-tooltip>
+              <formatted-text>
+                <run fontcolor='#757575'>KATEGORI&#9;: </run>
+                <run bold='true'><![CDATA[<[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Kategori:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>SPESIALISASI&#9;: </run>
+                <run bold='true'><![CDATA[<[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Spesialisasi:nk]>]]></run>
+                <run>Æ&#10;</run>
+                <run fontcolor='#757575'>HARGA RATA - RATA TERKINI&#9;: </run>
+                <run bold='true'><![CDATA[<[federated.05dksge1ngbv9u190lyfd1apb9nd].[avg:Harga_Terkini_Rp:qk]>]]></run>
+              </formatted-text>
+            </customized-tooltip>
+            <style>
+              <style-rule element='cell'>
+                <format attr='text-orientation' value='0' />
+              </style-rule>
+              <style-rule element='mark'>
+                <format attr='mark-labels-cull' value='true' />
+                <format attr='mark-labels-show' value='true' />
+              </style-rule>
+            </style>
+          </pane>
+        </panes>
+        <rows>([federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Kategori:nk] / [federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Spesialisasi:nk])</rows>
+        <cols />
+      </table>
+      <simple-id uuid='{B92F431C-6CAA-494F-8A09-0D9BDD4BB84E}' />
+    </worksheet>
+  </worksheets>
+  <dashboards>
+    <dashboard enable-sort-zone-taborder='true' name='DS - ANALISA TARIF TELEKONSULTASI'>
+      <layout-options>
+        <title>
+          <formatted-text>
+            <run bold='true' fontalignment='1'>ANALISA TARIF TELEKONSULTASI</run>
+          </formatted-text>
+        </title>
+      </layout-options>
+      <repository-location derived-from='https://public.tableau.com/workbooks/Analisis_Tarif_Telekonsultasi_Dokter/Dashboard1?rev=' id='131729428' path='/workbooks/Analisis_Tarif_Telekonsultasi_Dokter' revision='' />
+      <style />
+      <size sizing-mode='automatic' />
+      <zones>
+        <zone h='100000' id='4' type-v2='layout-basic' w='100000' x='0' y='0'>
+          <zone h='77057' id='13' param='horz' type-v2='layout-flow' w='99152' x='424' y='927'>
+            <zone h='77057' id='5' param='vert' type-v2='layout-flow' w='99152' x='424' y='927'>
+              <zone h='5678' id='7' type-v2='title' w='99152' x='424' y='927'>
+                <zone-style>
+                  <format attr='border-color' value='#000000' />
+                  <format attr='border-style' value='none' />
+                  <format attr='border-width' value='0' />
+                  <format attr='margin' value='4' />
+                </zone-style>
+              </zone>
+              <zone h='71379' id='6' type-v2='layout-basic' w='99152' x='424' y='6605'>
+                <zone h='34415' id='10' name='1. Segmen Tarif' w='99152' x='424' y='6605'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='32308' id='11' name='2. Supply vs Harga Layanan' w='49576' x='424' y='41020'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='36964' id='15' name='3. Tren Tingkat Pengalaman' w='49576' x='50000' y='41020'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+                <zone h='4656' id='14' name='2. Supply vs Harga Layanan' pane-specification-id='1' param='[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Calculation_0249335221538818:nk]' type-v2='color' w='49576' x='424' y='73328'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                  </zone-style>
+                </zone>
+              </zone>
+            </zone>
+          </zone>
+          <zone h='21089' id='16' name='4. Pemetaan Tarif Spesifik' w='99152' x='424' y='77984'>
+            <zone-style>
+              <format attr='border-color' value='#000000' />
+              <format attr='border-style' value='none' />
+              <format attr='border-width' value='0' />
+              <format attr='margin' value='4' />
+            </zone-style>
+          </zone>
+          <zone-style>
+            <format attr='border-color' value='#000000' />
+            <format attr='border-style' value='none' />
+            <format attr='border-width' value='0' />
+            <format attr='margin' value='8' />
+          </zone-style>
+        </zone>
+      </zones>
+      <devicelayouts>
+        <devicelayout auto-generated='true' name='Phone'>
+          <layout-options>
+            <title>
+              <formatted-text>
+                <run bold='true' fontalignment='1'>ANALISA TARIF TELEKONSULTASI</run>
+              </formatted-text>
+            </title>
+          </layout-options>
+          <size maxheight='1150' minheight='1150' sizing-mode='vscroll' />
+          <zones>
+            <zone h='100000' id='24' type-v2='layout-basic' w='100000' x='0' y='0'>
+              <zone h='98146' id='23' param='vert' type-v2='layout-flow' w='99152' x='424' y='927'>
+                <zone h='5678' id='7' type-v2='title' w='99152' x='424' y='927'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='267' h='34415' id='10' is-fixed='true' name='1. Segmen Tarif' w='99152' x='424' y='6605'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='251' h='32308' id='11' is-fixed='true' name='2. Supply vs Harga Layanan' w='49576' x='424' y='41020'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone h='4656' id='14' name='2. Supply vs Harga Layanan' pane-specification-id='1' param='[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Calculation_0249335221538818:nk]' type-v2='color' w='49576' x='424' y='73328'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='280' h='36964' id='15' is-fixed='true' name='3. Tren Tingkat Pengalaman' w='49576' x='50000' y='41020'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+                <zone fixed-size='161' h='21089' id='16' is-fixed='true' name='4. Pemetaan Tarif Spesifik' w='99152' x='424' y='77984'>
+                  <zone-style>
+                    <format attr='border-color' value='#000000' />
+                    <format attr='border-style' value='none' />
+                    <format attr='border-width' value='0' />
+                    <format attr='margin' value='4' />
+                    <format attr='padding' value='0' />
+                  </zone-style>
+                </zone>
+              </zone>
+              <zone-style>
+                <format attr='border-color' value='#000000' />
+                <format attr='border-style' value='none' />
+                <format attr='border-width' value='0' />
+                <format attr='margin' value='8' />
+              </zone-style>
+            </zone>
+          </zones>
+        </devicelayout>
+      </devicelayouts>
+      <simple-id uuid='{D82C17E0-BC48-4766-B5C5-441C648DE485}' />
+    </dashboard>
+  </dashboards>
+  <windows show-side-pane='false' source-height='37'>
+    <window class='worksheet' maximized='true' name='1. Segmen Tarif'>
+      <cards>
+        <edge name='left'>
+          <strip size='375'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='38'>
+            <card type='columns' />
+          </strip>
+          <strip size='38'>
+            <card type='rows' />
+          </strip>
+          <strip size='38'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{7FB0C35A-E85F-41CC-80F2-6032C49ABB44}' />
+    </window>
+    <window class='worksheet' name='2. Supply vs Harga Layanan'>
+      <cards>
+        <edge name='left'>
+          <strip size='200'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='38'>
+            <card type='columns' />
+          </strip>
+          <strip size='38'>
+            <card type='rows' />
+          </strip>
+          <strip size='38'>
+            <card type='title' />
+          </strip>
+        </edge>
+        <edge name='bottom'>
+          <strip size='38'>
+            <card pane-specification-id='1' param='[federated.05dksge1ngbv9u190lyfd1apb9nd].[none:Calculation_0249335221538818:nk]' type='color' />
+          </strip>
+        </edge>
+      </cards>
+      <simple-id uuid='{AF74D965-93DF-471A-A13B-F061F9A69230}' />
+    </window>
+    <window class='worksheet' name='3. Tren Tingkat Pengalaman'>
+      <cards>
+        <edge name='left'>
+          <strip size='200'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='38'>
+            <card type='columns' />
+          </strip>
+          <strip size='38'>
+            <card type='rows' />
+          </strip>
+          <strip size='38'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='entire-view' />
+      </viewpoint>
+      <simple-id uuid='{659AA1AC-9766-4E7D-BBF3-1B25C7EFA15D}' />
+    </window>
+    <window class='worksheet' name='4. Pemetaan Tarif Spesifik'>
+      <cards>
+        <edge name='left'>
+          <strip size='200'>
+            <card type='pages' />
+            <card type='filters' />
+            <card type='marks' />
+          </strip>
+        </edge>
+        <edge name='top'>
+          <strip size='38'>
+            <card type='columns' />
+          </strip>
+          <strip size='38'>
+            <card type='rows' />
+          </strip>
+          <strip size='38'>
+            <card type='title' />
+          </strip>
+        </edge>
+      </cards>
+      <viewpoint>
+        <zoom type='fit-width' />
+      </viewpoint>
+      <simple-id uuid='{E5B3510B-5E5A-407C-AD45-B65336F338BF}' />
+    </window>
+    <window class='dashboard' name='DS - ANALISA TARIF TELEKONSULTASI'>
+      <viewpoints>
+        <viewpoint name='1. Segmen Tarif'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='2. Supply vs Harga Layanan' />
+        <viewpoint name='3. Tren Tingkat Pengalaman'>
+          <zoom type='entire-view' />
+        </viewpoint>
+        <viewpoint name='4. Pemetaan Tarif Spesifik'>
+          <zoom type='fit-width' />
+        </viewpoint>
+      </viewpoints>
+      <active id='-1' />
+      <simple-id uuid='{3D367DDB-01DF-4403-BD7E-3724AD647C8C}' />
+    </window>
+  </windows>
+</workbook>
